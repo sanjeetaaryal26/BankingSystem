@@ -135,7 +135,7 @@ class Bank {
     for (var acc in _accounts) {
       if (acc.accountNumber == accNo) return acc;
     }
-    print("⚠ Account not found!");
+    print("Account not found!");
     return null;
   }
 
@@ -176,13 +176,13 @@ void main() {
   // Perform operations
   savings.withdraw(200);
   savings.deposit(100);
-  print(" Interest for Alice: \$${savings.calculateInterest().toStringAsFixed(2)}");
+  print(" Interest for Sita: \$${savings.calculateInterest().toStringAsFixed(2)}");
 
   checking.withdraw(900); // triggers overdraft
   checking.deposit(200);
 
   premium.withdraw(5000);
-  print(" Interest for Charlie: \$${premium.calculateInterest().toStringAsFixed(2)}");
+  print(" Interest for Sanjeeta: \$${premium.calculateInterest().toStringAsFixed(2)}");
 
   // Transfer between accounts
   bank.transfer(1003, 1002, 1000);
