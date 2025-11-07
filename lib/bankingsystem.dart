@@ -166,7 +166,7 @@ void main() {
   // Create accounts
   var savings = SavingsAccount(1001, "Sita", 1500);
   var checking = CheckingAccount(1002, "Ram", 800);
-  var premium = PremiumAccount(1003, "Hari", 20000);
+  var premium = PremiumAccount(1003, "Sanjeeta", 20000);
 
   // Add accounts to bank
   bank.addAccount(savings);
